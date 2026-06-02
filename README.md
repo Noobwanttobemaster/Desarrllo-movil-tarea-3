@@ -1,16 +1,25 @@
-# React + Vite
+**Descripción:**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada con React, compatible con computadoras, tabletas y dispositivos móviles. Integra múltiples funcionalidades interactivas mediante una interfaz intuitiva y responsive.
 
-Currently, two official plugins are available:
+Prueba sin descargar nada: **(https://silver-cendol-e1a2ec.netlify.app/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Tecnologías Utilizadas**
+React
+React Router DOM
+JavaScript ES6+
+HTML5
+CSS3
+Vite
 
-## React Compiler
+**Ejecución del Proyecto**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Instalar dependencias:
 
-## Expanding the ESLint configuration
+npm install
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Iniciar la aplicación:
+
+npm run dev
+
+Autor: Joseph Luis Cante
